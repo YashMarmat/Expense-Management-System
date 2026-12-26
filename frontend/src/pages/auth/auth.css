@@ -1,0 +1,126 @@
+.auth {
+  display: grid;
+  min-height: 100dvh;
+  grid-template-columns: 48% 52%;
+  background: white;
+}
+.auth section {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background: #063f3b;
+  color: white;
+  overflow: hidden;
+  padding: clamp(28px, 4vw, 68px) 0;
+}
+.auth .brand {
+  align-self: flex-start;
+  margin-left: 10%;
+}
+.auth .brand i {
+  background: #a9f0d0;
+  color: #054c41;
+}
+.art {
+  margin: auto 0;
+  width: 94%;
+  max-width: 670px;
+}
+.art svg {
+  display: block;
+  width: 100%;
+  max-height: 53vh;
+}
+.pitch {
+  width: 80%;
+  padding-bottom: 3vh;
+}
+.pitch h1 {
+  font-size: clamp(30px, 3.25vw, 60px);
+  letter-spacing: -0.05em;
+}
+.pitch em {
+  color: #a9f0d0;
+  font-style: normal;
+}
+.pitch p {
+  font-size: 17px;
+  color: #c4dfda;
+  max-width: 410px;
+  margin-top: 15px;
+}
+.auth main {
+  display: grid;
+  place-items: center;
+  padding: 45px 7%;
+}
+.auth form {
+  width: min(100%, 400px);
+  gap: 22px;
+}
+.auth form h1 {
+  font-size: clamp(31px, 3vw, 40px);
+}
+.auth form p {
+  font-size: 16px;
+  margin: -12px 0 11px;
+}
+.auth label {
+  font-size: 14px;
+  gap: 9px;
+}
+.field {
+  position: relative;
+  color: #6c8287;
+}
+.field > svg {
+  position: absolute;
+  left: 16px;
+  top: 17px;
+}
+.field input {
+  padding: 14px 46px;
+  height: 53px;
+  color: var(--ink);
+  font-size: 15px;
+}
+.field button {
+  border: 0;
+  position: absolute;
+  right: 4px;
+  top: 5px;
+  background: transparent;
+}
+.auth .primary {
+  margin-top: 4px;
+  height: 52px;
+  font-size: 16px;
+}
+.switch {
+  text-align: center;
+  color: var(--muted);
+  margin-top: 5px;
+}
+@media (max-width: 760px) {
+  .auth {
+    display: flex;
+    flex-direction: column;
+  }
+  .auth section {
+    padding: 20px 0;
+  }
+  .auth .brand {
+    margin-left: 7%;
+  }
+  .art,
+  .pitch {
+    display: none;
+  }
+  .auth main {
+    flex: 1;
+  }
+  .field input {
+    font-size: 16px;
+  }
+}

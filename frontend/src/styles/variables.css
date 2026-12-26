@@ -1,0 +1,15 @@
+:root {
+  --ink: #162e34;
+  --muted: #586e76;
+  --line: #dfe7e7;
+  --canvas: #f5f8f8;
+  --teal: #087563;
+  --dark: #07594f;
+  --mint: #e3f6ef;
+  --red: #bc4145;
+  --rose: #ffedeb;
+  --space: 22px;
+  --radius: 16px;
+  --font: "Manrope Variable", system-ui, sans-serif;
+  --shadow: 0 2px 5px #153e3505;
+}

@@ -1,0 +1,151 @@
+.shell {
+  display: grid;
+  grid-template-columns: 238px minmax(0, 1fr);
+  min-height: 100dvh;
+}
+aside {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  background: white;
+  border-right: 1px solid var(--line);
+  padding: 24px 16px;
+  overflow: auto;
+}
+.brand {
+  font-weight: 850;
+  font-size: 24px;
+  letter-spacing: -1px;
+}
+.brand i {
+  width: 37px;
+  height: 37px;
+  background: var(--teal);
+  color: white;
+  border-radius: 11px;
+}
+aside .brand {
+  margin: 0 auto 36px 12px;
+}
+nav {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+nav a,
+aside button {
+  border: 0;
+  padding: 13px 16px;
+  border-radius: 10px;
+  gap: 14px;
+  color: var(--muted);
+  font-weight: 650;
+  justify-content: start;
+}
+nav a:hover {
+  background: var(--canvas);
+  text-decoration: none;
+}
+nav a.active {
+  background: var(--mint);
+  color: var(--dark);
+}
+nav a:last-child {
+  margin-top: 22px;
+}
+.collapse {
+  margin-top: auto;
+}
+.workspace {
+  min-width: 0;
+}
+header {
+  height: 71px;
+  border-bottom: 1px solid var(--line);
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 3.5%;
+}
+.identity {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  max-width: 85%;
+}
+.identity b {
+  display: grid;
+  place-items: center;
+  color: var(--teal);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+}
+.menu,
+.shade {
+  display: none;
+}
+.workspace main {
+  max-width: 1550px;
+  margin: auto;
+  padding: 30px 3.5% 64px;
+  display: grid;
+  gap: var(--space);
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 801px) {
+  .small {
+    grid-template-columns: 84px minmax(0, 1fr);
+  }
+  .small aside span {
+    display: none;
+  }
+  .small .brand {
+    margin-inline: auto;
+  }
+  .small .collapse svg {
+    transform: rotate(180deg);
+  }
+}
+@media (max-width: 800px) {
+  .shell {
+    display: block;
+  }
+  aside {
+    display: none;
+    position: fixed;
+    width: 238px;
+    z-index: 5;
+  }
+  .open aside,
+  .menu {
+    display: flex;
+  }
+  .menu {
+    border: 0;
+    padding: 8px;
+  }
+  .open .shade {
+    display: block;
+    position: fixed;
+    inset: 0;
+    border: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 4;
+    border-radius: 0;
+    background: #10283166;
+  }
+  .collapse {
+    display: none;
+  }
+  header {
+    justify-content: space-between;
+    height: 60px;
+  }
+  .workspace main {
+    padding-top: 19px;
+  }
+}
